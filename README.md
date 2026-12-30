@@ -19,16 +19,42 @@ https://github.com/<https://github.com/master-alam-vau-ok-441>/<https://github.c
 # 3D AI Pro Cam Studio (GitHub Auto-Build EXE)
 
 
-<img src="https://github.com/MRVIVEK-CODER/Decompiler/blob/main/106824690-8dd73a00-66ad-11eb-89e2-53e13ac6f594.gif" alt="" border="0" />
 
 # FUCK BOY TERA PAPA ALAMGIR
 
 ## Demo Video (Always Playable)
-[![Watch Demo Video](https://img.shields.io/badge/▶_Play_Demo_Video-1000019468.mp4-red?style=for-the-badge)](https://github.com/<YOUR-USERNAME>/<YOUR-REPO>/blob/main/assets/1000019468.mp4?raw=true)
+# 3D AI Pro Cam Studio (GitHub Auto-Build EXE)
 
-- Direct Link: https://github.com/<YOUR-USERNAME>/<YOUR-REPO>/raw/main/assets/1000019468.mp4
-- Repo Path: [assets/1000019468.mp4](assets/1000019468.mp4)
+[![GitHub Profile](https://img.shields.io/badge/GitHub-master--alam--vau--ok--441-181717?style=for-the-badge&logo=github)](https://github.com/master-alam-vau-ok-441)
+[![Repository](https://img.shields.io/badge/Repo-3D--AI--Pro--Cam--GitHub--Build--v6--Liveness-1976d2?style=for-the-badge)](https://github.com/master-alam-vau-ok-441/3D-AI-Pro-Cam-GitHub-Build-v6-Liveness)
+[![Platform](https://img.shields.io/badge/Platform-Windows%20EXE-0078D6?style=for-the-badge&logo=windows)](https://github.com/master-alam-vau-ok-441/3D-AI-Pro-Cam-GitHub-Build-v6-Liveness/actions)
 
 
 
+> **Owner:** [master-alam-vau-ok-441](https://github.com/master-alam-vau-ok-441)  
+> **Repository:** [3D-AI-Pro-Cam-GitHub-Build-v6-Liveness](https://github.com/master-alam-vau-ok-441/3D-AI-Pro-Cam-GitHub-Build-v6-Liveness)
+
+---
+
+## ✨ মূল ফিচারসমূহ
+* **Auto Cam Live Verification (`LIVE VERIFY`):** ৪ ধাপের অটো লাইভ ভেরিফিকেশন সিকোয়েন্স (*Straight Still → Look Down → Turn Left → Look Up*)
+* **16+ Real-Time Camera Effects:** Grayscale, Edge 3D, Cartoon, Sketch, HDR Enhance, Night Vision ও আরও অনেক কিছু
+* **Background & 3D Motion:** Blur Background, Chroma Green Screen, Image Blend এবং IMG-to-VID 3D অ্যানিমেশন
+* **Studio Controls:** Virtual Camera সাপোর্ট, MP4 রেকর্ডিং, Snapshot, Gallery Manager ও Identity Hub
+
+---
+
+## 🚀 যেভাবে ফাইলটি সরাসরি আপনার ল্যাপটপে ডাবল-ক্লিক করে চালান—কোনো Python বা `.bat` লাগবে না।
+
+---
+
+## 🎬 Demo Media
+* **Auto-Loop GIF (যদি `assets/demo.gif` আপলোড করেন):**  
+  `![Demo](https://raw.githubusercontent.com/master-alam-vau-ok-441/3D-AI-Pro-Cam-GitHub-Build-v6-Liveness/main/assets/demo.gif)`
+* **Video File Link (যদি `assets/1000019468.mp4` আপলোড করেন):**  
+  [1000019468.mp4](https://github.com/master-alam-vau-ok-441/3D-AI-Pro-Cam-GitHub-Build-v6-Liveness/blob/main/assets/1000019468.mp4)
+
+---
+
+## ⚙️ 
 # FUCK BOY TERA PAPA ALAMGIR
