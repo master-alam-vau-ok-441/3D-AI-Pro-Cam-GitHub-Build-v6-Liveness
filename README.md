@@ -49,9 +49,9 @@ https://github.com/<https://github.com/master-alam-vau-ok-441>/<https://github.c
 ---
 
 ## 🎬 Demo Media
-* **Auto-Loop GIF (যদি `assets/demo.gif` আপলোড করেন):**  
+* **Auto-Loop GIF (যদি `assets/demo.gif`):**  
   `![Demo](https://raw.githubusercontent.com/master-alam-vau-ok-441/3D-AI-Pro-Cam-GitHub-Build-v6-Liveness/main/assets/demo.gif)`
-* **Video File Link (যদি `assets/1000019468.mp4` আপলোড করেন):**  
+* **Video File Link (যদি `assets/1000019468.mp4`):**  
   [1000019468.mp4](https://github.com/master-alam-vau-ok-441/3D-AI-Pro-Cam-GitHub-Build-v6-Liveness/blob/main/assets/1000019468.mp4)
 
 ---
