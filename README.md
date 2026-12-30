@@ -16,5 +16,19 @@
 [1000019468.mp4](assets/1000019468.mp4)
 https://github.com/<https://github.com/master-alam-vau-ok-441>/<https://github.com/master-alam-vau-ok-441/3D-AI-Pro-Cam-GitHub-Build-v6-Liveness>/assets/1000019468.mp4
 
+# 3D AI Pro Cam Studio (GitHub Auto-Build EXE)
+
+
+<img src="https://github.com/MRVIVEK-CODER/Decompiler/blob/main/106824690-8dd73a00-66ad-11eb-89e2-53e13ac6f594.gif" alt="" border="0" />
+
+# FUCK BOY TERA PAPA ALAMGIR
+
+## Demo Video (Always Playable)
+[![Watch Demo Video](https://img.shields.io/badge/▶_Play_Demo_Video-1000019468.mp4-red?style=for-the-badge)](https://github.com/<YOUR-USERNAME>/<YOUR-REPO>/blob/main/assets/1000019468.mp4?raw=true)
+
+- Direct Link: https://github.com/<YOUR-USERNAME>/<YOUR-REPO>/raw/main/assets/1000019468.mp4
+- Repo Path: [assets/1000019468.mp4](assets/1000019468.mp4)
+
+
 
 # FUCK BOY TERA PAPA ALAMGIR
