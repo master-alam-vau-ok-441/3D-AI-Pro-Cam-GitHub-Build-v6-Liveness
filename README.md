@@ -1,26 +1,11 @@
 # 3D AI Pro Cam Studio (GitHub Auto-Build EXE)
 
-কোনো `.bat` ফাইল ছাড়াই সরাসরি **GitHub Actions** দিয়ে Windows `.exe` সফটওয়্যার বিল্ড করার জন্য প্রস্তুত প্রজেক্ট।
+#TOMAR BAP AMI ALAMGIR SO TAKE CARE (🤧)
 
-## যেভাবে GitHub থেকে `.exe` বানাবেন
-1. এই জিপের সব ফাইল আপনার GitHub রিপোজিটরিতে আপলোড করুন।
-2. রিপোজিটরির **Actions** ট্যাবে যান।
-3. **Build 3D AI Pro Cam Windows EXE** ওয়ার্কফ্লোটি সিলেক্ট করে **Run workflow** চাপুন (অথবা কোড পুশ করলেই অটোমেটিক চলবে)।
-4. বিল্ড শেষ হলে **Artifacts** সেকশন থেকে `3D_AI_Pro_Cam-Windows-EXE` ডাউনলোড করে আনজিপ করুন।
-5. ভেতরের `3D_AI_Pro_Cam.exe` ফাইলটি সরাসরি আপনার ল্যাপটপে ডাবল-ক্লিক করে চালান—কোনো Python বা `.bat` লাগবে না।
+# 3D AI Pro Cam Studio (GitHub Auto-Build EXE)
 
-## প্রজেক্ট স্ট্রাকচার
-```text
-├── .github/workflows/build.yml   # GitHub Actions Windows EXE বিল্ড
-├── 3D_AI_Pro_Cam.spec            # PyInstaller কনফিগারেশন
-├── modules/
-│   ├── __init__.py
-│   ├── effects.py                # ১৬+ ক্যামেরা ইফেক্ট, ব্যাকগ্রাউন্ড, AI ও 3D মোশন
-│   └── style.py                  # ডার্ক স্টুডিও থিম (QSS)
-├── gallery_media/
-├── captures/
-├── profiles/
-├── app.py                        # মূল সফটওয়্যার
-├── requirements.txt
-└── .gitignore
-```
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Neuton&size=25&color=30FF40&background=000000&center=true&vCenter=true&width=360&height=60&lines=Hello+BROTHER%2C+I'm+FUCK+BOY+ALAMGIR+Here;Today+I+will+tell+you+;Fuck+All+Programer;TERA+PAPA+ALAMGIR+Tools+PAID;PRIYA+MY+EX;PRIYA+TOR+MAYRE+CHODI;01712034653;So+Let's+Enjoy+Everybody+🔥+🤙+%3Av)](https://git.io/typing-svg)
+
+<img src="https://github.com/MRVIVEK-CODER/Decompiler/blob/main/106824690-8dd73a00-66ad-11eb-89e2-53e13ac6f594.gif" alt="" border="0" />
+
+# FUCK BOY TERA PAPA ALAMGIR
